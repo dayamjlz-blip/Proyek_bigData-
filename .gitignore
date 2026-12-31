@@ -1,0 +1,18 @@
+# Dataset mentah & cache hasil ETL (melebihi batas ukuran file GitHub)
+cicids2018_raw/
+parquet_cache/
+*.parquet
+*.snappy.parquet
+
+# Data sementara & cache Python / Jupyter / Colab
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+venv/
+.venv/
+
+# File sistem
+.DS_Store
+Thumbs.db
+desktop.ini

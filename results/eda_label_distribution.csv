@@ -1,0 +1,17 @@
+label_asli,kategori_biner,jumlah_baris,persentase
+Benign,Normal (0),13484708,83.0697
+DDOS attack-HOIC,Anomali (1),686012,4.2260
+DDoS attacks-LOIC-HTTP,Anomali (1),576191,3.5495
+DoS attacks-Hulk,Anomali (1),461912,2.8455
+Bot,Anomali (1),286191,1.7630
+FTP-BruteForce,Anomali (1),193360,1.1912
+SSH-Bruteforce,Anomali (1),187589,1.1556
+Infilteration,Anomali (1),161934,0.9976
+DoS attacks-SlowHTTPTest,Anomali (1),139890,0.8618
+DoS attacks-GoldenEye,Anomali (1),41508,0.2557
+DoS attacks-Slowloris,Anomali (1),10990,0.0677
+DDOS attack-LOIC-UDP,Anomali (1),1730,0.0107
+Brute Force -Web,Anomali (1),611,0.0038
+Brute Force -XSS,Anomali (1),230,0.0014
+SQL Injection,Anomali (1),87,0.0005
+Label,Header_Nyasar,59,0.0004
